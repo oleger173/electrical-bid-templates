@@ -1,0 +1,13 @@
+Scope item,What to check,Bidder A status (included / excluded / not mentioned),Bidder A allowance,Bidder B status (included / excluded / not mentioned),Bidder B allowance,Bidder C status (included / excluded / not mentioned),Bidder C allowance
+Base scope by drawing,"Every sheet and every panel, feeder and device the bid claims to cover",,,,,,
+Addenda,"Which addenda the bid acknowledges, and whether the price reflects them",,,,,,
+Alternates,"A separate price for each alternate, written the way the bid form asks",,,,,,
+Long lead equipment,"Switchgear, UPS, generators and transfer switches, with lead times and who buys them",,,,,,
+Temporary power and lighting,"Included, excluded or left for the general contractor",,,,,,
+"Low voltage, fire alarm, controls",Inside the electrical price or carried by another trade,,,,,,
+"Testing, start up, commissioning support","Factory start up, testing reports, hours on site with the commissioning agent",,,,,,
+"Permits, fees, bonds","Who pays, and whether the bond cost is in the number",,,,,,
+Schedule and shutdowns,"Overtime, night work and outage windows the documents require",,,,,,
+Bid as submitted,,,,,,,
+Total allowances,,,,,,,
+Leveled total,Bid as submitted plus allowances,,,,,,
